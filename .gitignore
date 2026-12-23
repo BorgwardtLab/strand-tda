@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+
+# ---- Environments ----
+.venv/
+venv/
+env/
+
+# ---- Test / coverage caches ----
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- Large datasets (fetched from original sources by the scripts) ----
+abide/data/
+abide/diagrams/
+benchmark/data/
+benchmark/data_flooder/
+benchmark/diagrams/
+
+# ---- Generated outputs (the paper's results are kept in experiments/results/) ----
+experiments/output/
+benchmark/logs/
+benchmark/results/
+benchmark/results_*/
+benchmark/tables/
+abide/tables/
+abide/results/
+abide/figures/
+abide/logs/
+*.png
+*.pdf
+!docs/*.png
+!experiments/results/*.png
+!experiments/results/*.pdf
+
+# ---- OS / editor cruft ----
+.DS_Store

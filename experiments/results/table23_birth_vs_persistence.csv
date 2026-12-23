@@ -1,0 +1,4 @@
+scenario,persistence,birth,strand_f_bonferroni,strand_f_combined,n_reps
+Identical diagrams,0.056,0.046,0.052,0.044,500
+"Same lifetimes, different births",0.044,1.0,1.0,1.0,500
+"Different lifetimes, same births",1.0,0.05,1.0,1.0,500
